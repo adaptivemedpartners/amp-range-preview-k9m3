@@ -2589,7 +2589,7 @@ window.AMP_CONTENT = {
       bullets: [
         { k: "Practice", v: "General diagnostic radiology with a stable 6-radiologist onsite group at a 418-bed regional referral center (Level III trauma, primary stroke): Monday to Friday with flexible shifts, weekend call 8a–4p that can be read remotely, about 60–70 RVUs a day, CT, MRI, PET/CT, mammography, ultrasound, and nuclear medicine, Epic" },
         { k: "Setting", v: "Georgia · Valdosta, the “Azalea City” 15 miles from Florida with mild winters and median homes around $167,000" },
-        { k: "Package", v: "Group earns about $800,000 per physician on average under a shared wRVU pool ($54 per wRVU), $50,000 sign-on forgiven over 2 years, 12 weeks PTO, 1099 contractor with own malpractice — full details on a short call with your recruiter" },
+        { k: "Package", v: "Group earns about $800,000 per physician on average under a shared wRVU pool, $50,000 sign-on forgiven over 2 years, 12 weeks PTO, 1099 contractor with own malpractice — full details on a short call with your recruiter" },
         { k: "Next", v: "Tap to Talk / Text / Email — AMP routes you to the right recruiter" },
       ],
       recruiter: {
