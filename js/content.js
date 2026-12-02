@@ -2557,12 +2557,12 @@ window.AMP_CONTENT = {
       region: "west",
       state: "California",
       stateAbbr: "CA",
-      title: "$744,000 First-Year Package Just Minutes from Southern California",
+      title: "$1,137,500 First-Year Financial Package: Radiology in Bakersfield, CA",
       sub: "Radiology · RAD-8256 · California",
       bullets: [
         { k: "Practice", v: "A rare chance to join a thriving radiology group offering partnership after just one year!" },
-        { k: "Setting", v: "California · just minutes from Southern California's coast, cities and sunshine" },
-        { k: "Package", v: "Full compensation details on a short call with your recruiter" },
+        { k: "Setting", v: "Bakersfield, CA · Central California, about 1.5 hours from Los Angeles" },
+        { k: "Package", v: "First-year financial package of $1,137,500 (includes a $200,000 sign-on bonus); partnership after one year ($150,000 buy-in) — full details on a short call with your recruiter" },
         { k: "Next", v: "Tap to Talk / Text / Email — AMP routes you to the right recruiter" },
       ],
       recruiter: {
