@@ -1,23 +1,6 @@
 {
   "site": "adaptivemedicalpartners.com",
-  "build": "2329",
-  "label": "2329-rad8354-remove-rvu-rate",
-  "deployed": "2026-11-30 CT",
-  "changes": [
-    "RAD-8354 (SGMC diagnostic radiology, South Georgia) public Package line: removed the published RVU rate '($54 per wRVU)' at the client contact's request.",
-    "Left the rest of the package and practice text, including average earnings, sign-on, PTO, shared wRVU pool wording, and 'about 60\u201370 RVUs a day'.",
-    "content.js cache-buster ?v=2324 -> ?v=2329 so browsers pick up the new Package bullet.",
-    "Revert: run /workspace/website-rad8354-rvu-20261130/REVERT.sh"
-  ],
-  "previous": {
-    "build": "2327",
-    "label": "2327-easypay-reword",
-    "deployed": "2026-11-18 CT",
-    "changes": [
-      "Easy Pay page wording only: existing-client header, AMP contact already on the site, Stripe checkout called out up top, plain-English invoice debit terms (no demand-draft phrasing).",
-      "Title/button renamed to Client invoice payment setup. Form fields, Stripe handoff URL, and other routes unchanged.",
-      "app.js cache-buster ?v=2325 -> ?v=2327 for the SEO/button copy change.",
-      "Revert: run /workspace/website-easypay-reword-20261118/REVERT.sh"
-    ]
-  }
+  "build": "2332",
+  "label": "2332-public-version-stamp",
+  "deployed": "2026-12-11 CT"
 }
