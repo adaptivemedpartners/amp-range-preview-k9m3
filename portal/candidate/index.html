@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta name="theme-color" content="#0d9488" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>AMP Candidate Portal (Beta Sandbox) — Adaptive Medical Partners</title>
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="icon" href="../icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../portal.css" />
+</head>
+<body>
+  <div class="top-banner" id="top-banner">
+    Adaptive Medical Partners · Three-Legged Portal · Beta Sandbox for Mike's Testing · Sample Data Only
+  </div>
+
+  <header class="portal-header">
+    <h1><span class="brand-dot" aria-hidden="true"></span>AMP Portal</h1>
+    <span class="sub" id="header-sub">Client · Candidate · Recruiter Hub</span>
+    <span class="sp"></span>
+    <span class="pill teal hidden" id="role-badge"></span>
+    <button type="button" class="btn sm hidden" id="btn-install-pwa">Install App</button>
+    <button type="button" class="btn sm hidden" id="btn-logout">Sign Out</button>
+  </header>
+
+  <main class="wrap">
+    <!-- Local Preview Switcher (for staged testing only) -->
+    <div class="demo-bar hidden" id="demo-bar" hidden>
+      <span class="pill warn">Staged Local Preview</span>
+      <span class="sub">Test any leg locally without live credentials:</span>
+      <button type="button" class="btn sm" data-demo-role="client">Client Portal</button>
+      <button type="button" class="btn sm" data-demo-role="candidate">Candidate Portal</button>
+      <button type="button" class="btn sm" data-demo-role="recruiter">Recruiter Hub</button>
+      <button type="button" class="btn sm" data-demo-role="auth">Sign-In Screen</button>
+    </div>
+
+    <!-- SIGN-IN SCREEN -->
+    <section id="view-auth" class="auth-shell">
+      <div class="card">
+        <h2>Passwordless Sign-In</h2>
+        <h3>Candidate Portal Sign-In</h3>
+        <p class="sub" style="margin-bottom:14px">
+          <span class="pill warn">Beta Sandbox</span> Personal testing environment with sample data only. No email or text message is sent, and no real candidate or client records are shown.
+        </p>
+
+        <div class="seg" role="tablist" aria-label="Sign-in channel">
+          <button type="button" id="ch-email" class="on" role="tab" aria-selected="true">Email Code</button>
+          <button type="button" id="ch-sms" role="tab" aria-selected="false">SMS Code</button>
+        </div>
+
+        <div id="auth-status" class="status-msg hidden" role="status"></div>
+
+        <form id="form-request-code">
+          <label class="field-label" for="auth-dest" id="auth-dest-label">Email Address</label>
+          <input class="field" id="auth-dest" type="email" autocomplete="email" placeholder="you@hospital.org or dr.name@gmail.com" required />
+          <button type="submit" class="btn primary" style="width:100%">Continue</button>
+        </form>
+
+        <form id="form-verify-code" class="hidden" style="margin-top:14px">
+          <label class="field-label" for="auth-code">6-Digit Verification Code</label>
+          <input class="field" id="auth-code" type="text" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" placeholder="123456" required />
+          <div style="display:flex;gap:8px">
+            <button type="submit" class="btn primary" style="flex:1">Verify &amp; Sign In</button>
+            <button type="button" class="btn" id="btn-back-auth">Back</button>
+          </div>
+        </form>
+
+        <p class="sub" style="margin-top:14px">
+          Need portal access? Contact your Adaptive Medical Partners recruiter to activate your account.
+        </p>
+        <div class="card" id="beta-demo-logins" style="margin-top:14px;background:#081322">
+          <h2>Beta Sandbox Demo Logins</h2>
+          <p class="sub" style="margin-top:0">One tap signs you in. Or type the demo email above, press Continue, then enter demo code <strong>246810</strong>.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button type="button" class="btn primary" data-demo-login="candidate">Sign in as Demo Candidate</button>
+            
+          </div>
+          <div class="sub" style="margin-top:10px">
+            Demo Candidate: <strong>demo.candidate@adaptivemedicalpartners.com</strong><br>
+            
+            Demo code: <strong>246810</strong>
+          </div>
+          <div class="sub" style="margin-top:8px"><a href="../client/">Go to the Client Portal sign-in</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLIENT PORTAL VIEW -->
+    <section id="view-client" class="hidden"></section>
+
+    <!-- CANDIDATE PORTAL VIEW -->
+    <section id="view-candidate" class="hidden"></section>
+
+    <!-- RECRUITER HUB VIEW -->
+    <section id="view-recruiter" class="hidden"></section>
+  </main>
+
+  <script src="../portal.js"></script>
+</body>
+</html>

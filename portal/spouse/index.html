@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2f5066">
+<title>Welcome to Bakersfield, CA: A Quick Look for You & Your Family</title>
+<meta name="description" content="A spouse and family guide to life in Bakersfield, CA.">
+<style>
+  :root{
+    --ink:#1f2a33; --body:#3b4852; --muted:#5d6b76;
+    --steel:#406882; --steel-d:#2f5066; --steel-dd:#223c4d;
+    --slate:#9ca9b9; --sand:#f6f3ee; --sand-2:#efeae2; --card:#ffffff;
+    --line:#e4ddd2; --gold:#b08a4f; --gold-soft:#f3ead9;
+    --serif:"Cormorant Garamond","Libre Baskerville",Georgia,"Times New Roman",serif;
+    --sans:"Source Sans 3","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --r:18px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--sand);color:var(--body);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:var(--steel-d)}
+  h1,h2,h3{font-family:var(--serif);color:var(--ink);font-weight:600;margin:0;line-height:1.12}
+  p{margin:0 0 14px}
+  .wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+
+  /* staged strip */
+  .staged{background:#22303a;color:#f4efe6;font-size:12px;letter-spacing:.14em;text-transform:uppercase;text-align:center;padding:7px 12px;font-weight:600}
+  .staged span{opacity:.8;letter-spacing:.04em;text-transform:none;font-weight:400;margin-left:8px}
+
+  /* top bar */
+  .topbar{background:var(--sand);border-bottom:1px solid var(--line)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
+  .topbar img{height:30px;width:auto}
+  .topbar .kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--steel-d);font-weight:600;text-align:right}
+
+  /* hero */
+  .hero{position:relative;isolation:isolate;color:#fff;background:var(--steel-dd)}
+  .hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+  .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(20,36,47,.35) 0%,rgba(20,36,47,.55) 45%,rgba(20,36,47,.88) 100%)}
+  .hero .wrap{padding-top:120px;padding-bottom:44px;min-height:520px;display:flex;flex-direction:column;justify-content:flex-end}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#f3ead9;margin-bottom:14px}
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e6cfa3}
+  .hero h1{color:#fff;font-size:44px;letter-spacing:-.005em;max-width:760px}
+  .hero h1 em{font-style:italic;font-weight:500;color:#f6e7c9}
+  .hero .lede{color:#f1ece4;font-size:18px;max-width:640px;margin:16px 0 0}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+  .chips li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;border-radius:999px;padding:6px 13px;font-size:14px;font-weight:600;line-height:1.3}
+
+  /* sections */
+  section{padding:52px 0}
+  .sec-head{margin-bottom:22px}
+  .sec-num{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:6px}
+  .sec-head h2{font-size:36px}
+  .sec-head .sub{color:var(--muted);margin-top:8px;font-size:17px;max-width:680px}
+  .intro{padding:44px 0 8px}
+  .intro .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;box-shadow:0 10px 30px rgba(34,60,77,.06)}
+  .intro p{font-size:18px;color:var(--body)}
+  .intro p:last-child{margin-bottom:0}
+  .intro .sig{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--steel-d);margin-top:14px}
+
+  /* video */
+  .video-sec{padding-top:36px}
+  .player{position:relative;border-radius:var(--r);overflow:hidden;background:#16242e;aspect-ratio:16/9;box-shadow:0 18px 40px rgba(22,36,46,.22)}
+  .player img.poster,.player video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .player .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,28,.15),rgba(10,20,28,.55))}
+  .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;background:rgba(255,255,255,.94);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+  .play svg{width:30px;height:30px;margin-left:4px;fill:var(--steel-d)}
+  .player .tag{position:absolute;left:14px;top:14px;background:rgba(20,36,47,.78);color:#fff;border-radius:999px;padding:5px 11px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+  .player .cap{position:absolute;left:16px;right:16px;bottom:14px;color:#fff}
+  .player .cap strong{display:block;font-family:var(--serif);font-size:26px;font-weight:600;line-height:1.1}
+  .player .cap span{font-size:14px;opacity:.92}
+  .video-note{margin-top:12px;font-size:14px;color:var(--muted)}
+  .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
+  .gallery figure{margin:0;position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:var(--sand-2)}
+  .gallery img{width:100%;height:100%;object-fit:cover}
+  .gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;color:#fff;font-size:13px;font-weight:600;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.65))}
+
+  /* feature cards */
+  .feature{display:grid;gap:18px}
+  .photo{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:var(--sand-2)}
+  .photo img{width:100%;height:100%;object-fit:cover}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px}
+  .list{list-style:none;margin:0;padding:0}
+  .list li{position:relative;padding:11px 0 11px 30px;border-bottom:1px solid var(--line);color:var(--body)}
+  .list li:last-child{border-bottom:0}
+  .list li::before{content:"";position:absolute;left:2px;top:19px;width:12px;height:12px;border-radius:50%;background:var(--gold-soft);border:2px solid var(--gold)}
+  .list li a{font-weight:600;text-decoration:none;border-bottom:1px solid rgba(47,80,102,.35)}
+  .alt{background:var(--sand-2)}
+
+  /* recruiter placeholder */
+  .ph{margin-top:16px;border:1.5px dashed #c9a86a;background:#fbf6ec;border-radius:14px;padding:14px 16px}
+  .ph .lbl{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#7a5a24;background:#f1e2c4;border-radius:999px;padding:3px 9px;margin-bottom:8px}
+  .ph p{margin:0;color:#5a4a2e;font-size:15px}
+  .ph ul{margin:6px 0 0;padding-left:18px;color:#5a4a2e;font-size:15px}
+  .ph li{margin:3px 0}
+
+  /* getaways */
+  .trips{display:grid;gap:14px}
+  .trip{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:120px 1fr}
+  .trip .ph-img{background:var(--sand-2);min-height:120px}
+  .trip .ph-img img{width:100%;height:100%;object-fit:cover}
+  .trip .txt{padding:14px 16px;display:flex;flex-direction:column;justify-content:center}
+  .trip h3{font-size:24px}
+  .trip .time{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:2px}
+  .trip p{margin:4px 0 0;font-size:15px;color:var(--muted)}
+  .airport{margin-top:18px}
+
+  /* contact */
+  .contact{background:var(--steel-dd);color:#eef2f4;border-radius:22px;padding:30px 22px;display:grid;gap:22px}
+  .contact h2{color:#fff;font-size:34px}
+  .contact p{color:#d9e1e6}
+  .contact .who{display:flex;align-items:center;gap:14px;margin-top:6px}
+  .avatar{width:54px;height:54px;border-radius:50%;background:#f3ead9;color:var(--steel-dd);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:24px;font-weight:700;flex:none}
+  .contact .who strong{display:block;color:#fff;font-size:18px}
+  .contact .who span{font-size:14px;color:#c9d4db}
+  .btns{display:grid;gap:10px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:54px;border-radius:14px;font-weight:700;font-size:17px;text-decoration:none;padding:12px 18px;border:0;cursor:pointer;font-family:var(--sans)}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn-primary{background:#f3ead9;color:#22303a}
+  .btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+  .btn small{font-weight:500;opacity:.8}
+  .fine{font-size:13px;color:#b9c6ce;margin:4px 0 0;text-align:center}
+
+  /* article link */
+  .article{display:grid;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+  .article .img{aspect-ratio:16/10;background:var(--sand-2)}
+  .article .img img{width:100%;height:100%;object-fit:cover}
+  .article .txt{padding:4px 22px 24px}
+  .article h2{font-size:32px;margin:6px 0 10px}
+  .article .btn{display:inline-flex;background:var(--steel-d);color:#fff;min-height:50px;margin-top:6px}
+
+  /* forward blurb (doctor) */
+  .forward{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 20px}
+  .forward h2{font-size:30px}
+  .blurb{background:var(--sand);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:14px 0;font-size:16px;color:var(--ink);white-space:pre-wrap}
+  .blurb + .lbl2{margin-top:18px}
+  .lbl2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--steel-d)}
+  .copyrow{display:flex;flex-wrap:wrap;gap:10px}
+  .copyrow .btn{background:var(--steel-d);color:#fff;min-height:48px;font-size:16px}
+  .copyrow .btn.alt2{background:#fff;color:var(--steel-d);border:1.5px solid var(--steel-d)}
+  .copied{font-size:14px;color:#2e7d4f;font-weight:600;align-self:center}
+
+  footer{padding:36px 0 44px;text-align:center;color:var(--muted);font-size:14px}
+  footer img{height:28px;margin:0 auto 12px}
+  .badge{display:inline-block;margin-top:12px;border:1px solid #c9bfae;border-radius:999px;padding:4px 12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#6b5f4c}
+
+  @media (min-width:760px){
+    body{font-size:18px}
+    .wrap{padding:0 32px}
+    .hero .wrap{min-height:600px;padding-top:160px;padding-bottom:64px}
+    .hero h1{font-size:68px}
+    .hero .lede{font-size:21px}
+    section{padding:72px 0}
+    .sec-head h2{font-size:46px}
+    .intro .card{padding:36px 40px}
+    .gallery{grid-template-columns:repeat(4,1fr);gap:14px}
+    .feature{grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+    .feature.flip .photo{order:2}
+    .panel{padding:30px 32px}
+    .trips{grid-template-columns:repeat(3,1fr)}
+    .trip{grid-template-columns:1fr;grid-template-rows:190px auto}
+    .trip .txt{padding:18px 20px 22px}
+    .contact{grid-template-columns:1.3fr 1fr;align-items:center;padding:44px 48px;gap:40px}
+    .article{grid-template-columns:1fr 1.2fr;align-items:center}
+    .article .img{aspect-ratio:auto;height:100%;min-height:300px}
+    .article .txt{padding:36px 40px 36px 8px}
+    .forward{padding:36px 40px}
+    .player .cap strong{font-size:34px}
+  }
+  @media (max-width:380px){
+    .hero h1{font-size:38px}
+    .trip{grid-template-columns:100px 1fr}
+  }
+  @media print{
+    .staged,.forward,.copyrow{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="staged">Beta Sandbox Sample<span>Spouse &amp; Family Concierge sample page</span></div>
+
+<header class="topbar">
+  <div class="wrap">
+    <img src="assets/amp-lockup-black.png" alt="Adaptive Medical Partners">
+    <div class="kicker">Spouse &amp; Family<br>Concierge</div>
+  </div>
+</header>
+
+<div class="hero">
+  <img class="bg" src="photos/central-california-vineyard.jpg" alt="Central California vineyard at golden hour with mountains beyond">
+  <div class="wrap">
+    <div class="eyebrow">For you &amp; your family</div>
+    <h1>Welcome to Bakersfield, CA<br><em>A Quick Look for You &amp; Your Family</em></h1>
+    <p class="lede">A warm, easy-to-share look at everyday life here: schools and family life, careers, home, and the weekends waiting just down the road.</p>
+    <ul class="chips"><li>Central California with room to grow</li><li>About 1.5 hours to Los Angeles</li><li>About 1.5 hours to Sequoia National Park</li></ul>
+  </div>
+</div>
+
+<main>
+  <div class="intro">
+    <div class="wrap">
+      <div class="card">
+        <p>Hi there, and welcome. If you&#x27;re reading this, someone you love is exploring a new chapter in Bakersfield, California, and we wanted you to have a look at the place too, not just the job.</p>
+        <p>A move is a family decision. So this page skips the work details and focuses on what daily life can feel like here: where kids go to school, what careers and remote work look like, the homes and neighborhoods, how easy it is to travel, and where you can escape for a weekend.</p>
+        <p>Take your time with it. And if a question comes up, there&#x27;s a simple way to ask at the bottom of the page.</p>
+        <p class="sig">Warmly, your team at Adaptive Medical Partners</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 20-second area teaser -->
+  <section class="video-sec" id="teaser">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">A 20-second look</div>
+        <h2>Bakersfield in 20 Seconds</h2>
+        <p class="sub">A short glimpse of the area and the places families enjoy nearby.</p>
+      </div>
+      <div class="player" id="player" data-video="">
+        <img class="poster" src="photos/sequoia-family.jpg" alt="A family walking among giant sequoia trees"><div class="shade"></div><span class="tag">20-sec area teaser</span><div class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div><div class="cap"><strong>Bakersfield &amp; nearby</strong><span>Photo preview below until the 20-second clip is attached</span></div>
+      </div>
+      <p class="video-note">The 20-second area teaser video has not been attached yet. Until it is, the photo gallery below stands in for it.</p>
+      <div class="gallery">
+        <figure><img src="photos/bakersfield-dusk-skyline.jpg" alt="Bakersfield skyline at dusk"><figcaption>Bakersfield at dusk</figcaption></figure>
+        <figure><img src="photos/downtown-bakersfield.jpg" alt="Downtown Bakersfield street"><figcaption>Downtown Bakersfield</figcaption></figure>
+        <figure><img src="photos/kern-river.jpg" alt="The Kern River flowing over rocks"><figcaption>The Kern River</figcaption></figure>
+        <figure><img src="photos/sequoia-grove.jpg" alt="Giant sequoia grove"><figcaption>Sequoia groves</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schools -->
+  <section id="schools">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">Schools &amp; family life</div>
+        <h2>Schools &amp; Family Life</h2>
+        <p class="sub">What the community overview says about learning options across the metro.</p>
+      </div>
+      <div class="feature">
+        <div class="photo"><img src="photos/sequoia-family.jpg" alt="A family walking among giant sequoia trees"></div>
+        <div class="panel">
+          <ul class="list"><li>A mix of public and private K–12 options</li>
+            <li>Multiple high schools and middle schools across the metro</li>
+            <li>Several colleges and universities in the region</li>
+            <li>Day-to-day life that stays grounded and family-friendly</li></ul>
+          <div class="ph" data-recruiter-placeholder="true"><span class="lbl">Recruiter-editable · not in source packet</span><p>Add only after verifying for this family:</p><ul><li>Named schools or districts that fit the children&#x27;s ages (no rankings unless verified)</li><li>Youth sports, arts, and family activities</li><li>Childcare and preschool options</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career -->
+  <section id="career" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">Your career</div>
+        <h2>Spouse Career &amp; Remote-Work Connectivity</h2>
+        <p class="sub">A growing regional economy, with bigger cities within reach.</p>
+      </div>
+      <div class="feature flip">
+        <div class="photo"><img src="photos/downtown-bakersfield.jpg" alt="Downtown Bakersfield"></div>
+        <div class="panel">
+          <ul class="list"><li>A regional economy built around oil and gas, distribution, and agriculture</li>
+            <li>Metro population under 1 million</li>
+            <li>Los Angeles is about 1.5 hours away</li>
+            <li>Burbank and LAX are about 1.5–2 hours by car</li></ul>
+          <div class="ph" data-recruiter-placeholder="true"><span class="lbl">Recruiter-editable · not in source packet</span><p>Remote-work connectivity and spouse career details are not in the source packet. Add only verified items, such as:</p><ul><li>Home internet / fiber availability in the neighborhoods being considered</li><li>Local employers or professional networks relevant to the spouse&#x27;s field</li><li>Licensing or credential transfer notes for the spouse&#x27;s profession</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Housing -->
+  <section id="housing">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">Home &amp; everyday living</div>
+        <h2>Housing &amp; Everyday Living</h2>
+        <p class="sub">Room to spread out, at a cost of living well below coastal California.</p>
+      </div>
+      <div class="feature">
+        <div class="photo"><img src="photos/bakersfield-dusk-skyline.jpg" alt="Bakersfield skyline at dusk"></div>
+        <div class="panel">
+          <ul class="list"><li>Affordable housing, with median prices at $242,800, half the state average</li>
+            <li>Grocery, utilities, and transportation near or below the national average</li>
+            <li>Strong value compared with coastal California markets</li>
+            <li>New housing and retail mixed with long-standing neighborhoods that each have their own character</li>
+            <li>Country clubs, malls, and a wide range of local and national dining</li></ul>
+          <div class="ph" data-recruiter-placeholder="true"><span class="lbl">Recruiter-editable · not in source packet</span><p>Add only verified details:</p><ul><li>Neighborhoods worth touring on the visit</li><li>Local realtor contact for a home tour</li><li>Current home prices or rent ranges, if the recruiter confirms them</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Airport & weekends -->
+  <section id="getaways" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">Getting away</div>
+        <h2>Airport Access &amp; Weekend Getaways</h2>
+        <p class="sub">Sequoia National Park, the mountains, Los Angeles, and easy flights, all within a comfortable drive.</p>
+      </div>
+      <div class="trips">
+        <article class="trip"><div class="ph-img"><img src="photos/sequoia-grove.jpg" alt="Giant sequoia grove"></div><div class="txt"><div class="time">About 1.5 hours</div><h3>Sequoia National Park</h3><p>Exciting outdoor opportunities among the giant sequoias.</p></div></article>
+        <article class="trip"><div class="ph-img"><img src="photos/mountain-skiing.jpg" alt="Skiers on a snowy mountain slope"></div><div class="txt"><div class="time">Weekend escape</div><h3>The Mountains</h3><p>Weekend trips to the mountains are realistic from Bakersfield.</p></div></article>
+        <article class="trip"><div class="ph-img"><img src="photos/beach-bike-path.jpg" alt="Palm-lined beach bike path"></div><div class="txt"><div class="time">About 1.5 hours</div><h3>Los Angeles</h3><p>Easy access to Los Angeles for culture, dining, and a change of pace.</p></div></article>
+      </div>
+      <div class="panel airport">
+        <ul class="list"><li>Meadows Field (BFL), Bakersfield&#x27;s regional airport, with flights to major hubs</li>
+            <li>Burbank and LAX about 1.5–2 hours by car</li>
+            <li>Local breweries, including Temblor Brewing Company, plus <a href="https://www.stockdalecountryclub.com/" rel="noopener">Stockdale Country Club</a>, a historic private club</li></ul>
+        <div class="ph" data-recruiter-placeholder="true"><span class="lbl">Recruiter-editable · not in source packet</span><p>The source packet does not name the mountain or beach destination in these photos. Add a named spot and drive time only once verified.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="question">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2>Have a Question About the Area?</h2>
+          <p style="margin-top:12px">Curious about neighborhoods, schools, things to do with the kids, or what a weekend looks like? Ask anything about life here. No pressure at all.</p>
+          <div class="who">
+            <div class="avatar">MF</div>
+            <div><strong>Mike Freeman</strong><span>Your family's contact at Adaptive Medical Partners</span></div>
+          </div>
+        </div>
+        <div class="btns">
+          <a class="btn btn-primary" href="sms:+19725320355?&amp;body=Hi%20Mike%2C%20I%20have%20a%20question%20about%20life%20in%20Bakersfield%20for%20our%20family.">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+            Text Mike
+          </a>
+          <a class="btn btn-ghost" href="mailto:mfreeman@adaptivemedicalpartners.com?subject=Question%20about%20life%20in%20Bakersfield%20for%20our%20family">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            Email Mike
+          </a>
+          <p class="fine">(972) 532-0355 · mfreeman@adaptivemedicalpartners.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Article -->
+  <section id="article" class="alt">
+    <div class="wrap">
+      <div class="article">
+        <div class="img"><img src="photos/kern-river.jpg" alt="The Kern River"></div>
+        <div class="txt">
+          <div class="sec-num">A short read for couples</div>
+          <h2>Why Bringing Your Spouse on the Onsite Visit Matters</h2>
+          <p>Why seeing the town together, early, helps families make a move they both feel good about.</p>
+          <a class="btn" href="why-the-spouse-visit-matters.html">Read the article</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Forward blurb for the physician -->
+  <section id="forward">
+    <div class="wrap">
+      <div class="forward">
+        <div class="sec-num">For the physician</div>
+        <h2>Forward This to Your Spouse</h2>
+        <p style="margin-top:10px">Copy one of these notes and send it along with this link. Your spouse can look through it whenever it suits them.</p>
+        <div class="lbl2">Text message</div>
+        <div class="blurb" id="blurbSms">Hi love, I put together a quick look at Bakersfield for you and the family: schools, everyday life, housing, and weekend getaways. No pressure, just a feel for the area: [Spouse &amp; Family Concierge link]</div>
+        <div class="copyrow"><button class="btn" type="button" data-copy="blurbSms">Copy text message</button></div>
+        <div class="lbl2" style="margin-top:20px">Email</div>
+        <div class="blurb" id="blurbEmail">Subject: A quick look at Bakersfield for you &amp; the family
+
+Hi love,
+
+I wanted you to see Bakersfield for yourself, beyond the job itself. This short page is put together for spouses and families: schools and family life, career and remote-work options, housing and everyday living, airport access, and weekend getaways nearby.
+
+[Spouse &amp; Family Concierge link]
+
+Take a look whenever you have a few minutes, and tell me what you think. If anything catches your eye or raises a question, we can ask together.
+
+Love,
+[Your name]</div>
+        <div class="copyrow"><button class="btn alt2" type="button" data-copy="blurbEmail">Copy email</button><span class="copied" id="copied" aria-live="polite"></span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/amp-lockup-black.png" alt="Adaptive Medical Partners">
+    <div>Adaptive Medical Partners · Prepared for families exploring Bakersfield, CA</div>
+    <div class="badge">Beta Sandbox Sample</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.querySelectorAll("[data-copy]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var el = document.getElementById(btn.getAttribute("data-copy"));
+      var text = el ? el.innerText : "";
+      var done = function(){ var c = document.getElementById("copied"); if (c){ c.textContent = "Copied"; setTimeout(function(){ c.textContent = ""; }, 2200); } };
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+      function fallback(){ var ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); done(); } catch(e){} document.body.removeChild(ta); }
+    });
+  });
+  // Spouse view (?view=spouse): hides recruiter-only placeholders, the staged strip, and the physician forward card.
+  if (/[?&]view=spouse/.test(location.search)) {
+    document.querySelectorAll('.ph, .staged, .badge, #forward, .video-note').forEach(function(el){ el.style.display = "none"; });
+    document.body.classList.add("spouse-view");
+  }
+  var p = document.getElementById("player");
+  if (p && p.getAttribute("data-video")) {
+    p.addEventListener("click", function(){
+      if (p.querySelector("video")) return;
+      var v = document.createElement("video");
+      v.src = p.getAttribute("data-video"); v.controls = true; v.autoplay = true; v.playsInline = true;
+      v.setAttribute("playsinline", "");
+      p.innerHTML = ""; p.appendChild(v);
+    }, { once: true });
+  }
+})();
+</script>
+</body>
+</html>
