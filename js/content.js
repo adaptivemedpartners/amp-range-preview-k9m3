@@ -2873,6 +2873,50 @@ window.AMP_CONTENT = {
       url: "https://www.adaptivemedicalpartners.com/job/kansas-urology-u-8452",
       slug: "kansas-urology-u-8452",
     },
+    {
+      "id": "p-8467",
+      "code": "P-8467",
+      "specialty": "psychiatry_general",
+      "specialtyLabel": "Psychiatry",
+      "region": "northeast",
+      "state": "Pennsylvania",
+      "stateAbbr": "PA",
+      "title": "No Call, No Weekends: Outpatient Psychiatry in Historic Pottstown, Pennsylvania",
+      "sub": "Psychiatry · P-8467 · Pennsylvania",
+      "bullets": [
+        {
+          "k": "Practice",
+          "v": "Outpatient psychiatry at a nonprofit community health center, one location. See all ages, mostly adults, with some adolescents and few children. Patient load averages 12 a day at most; new visits up to an hour and follow-ups up to 30 minutes, in EPIC. Support includes a PNP, a child and adult psychiatrist, 4 case managers, 4 LCSWs, and a psych LPN. No call and no weekends."
+        },
+        {
+          "k": "Setting",
+          "v": "Pennsylvania · Pottstown is a compact historic borough on the Schuylkill River in Montgomery County, about 45–50 minutes from Philadelphia and about 2 hours from New York City. The Schuylkill River Trail is close by, and Valley Forge is about 25–30 minutes away."
+        },
+        {
+          "k": "Package",
+          "v": "Benefits include 15 days PTO, 12 paid holidays, 4 CME days, health, vision, and dental, a 401k with a 5% match, FTCA malpractice, medical dues, licensure and DEA reimbursed, and a Pennsylvania loan repayment program. Compensation is discussed directly with the recruiter."
+        },
+        {
+          "k": "Next",
+          "v": "Tap to Talk / Text / Email — AMP routes you to the right recruiter"
+        }
+      ],
+      "recruiter": {
+        "name": "Mike Freeman",
+        "phone": "972-532-0355",
+        "email": "mfreeman@adaptivemedicalpartners.com",
+        "cc": "inquire@adaptivemedicalpartners.com"
+      },
+      "hero": "",
+      "summit": {
+        "practice": 8,
+        "life": 8,
+        "location": 7,
+        "income": 6
+      },
+      "url": "https://www.adaptivemedicalpartners.com/job/pennsylvania-psychiatry-p-8467",
+      "slug": "pennsylvania-psychiatry-p-8467"
+    }
   ],
   posts: [
     { slug: "first-job-shortfalls-residents-fellows", title: "First-Job Shortfalls Residents and Fellows Should Spot Before They Sign", meta: "A practical first-job checklist for residents and fellows: schedule, support, contract literacy, and the questions that protect the first role.", byline: "Mike Freeman", tags: ["Residents", "Fellows", "Career"], mins: 8 },
